@@ -20,5 +20,6 @@ void loop() {
         return;
     }
     Serial.print("Temperature: ");
+
 // write your code here
 }
